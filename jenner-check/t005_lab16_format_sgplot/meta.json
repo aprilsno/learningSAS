@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_lab16_format_sgplot",
+  "source_file": "lab16.sas",
+  "source_blob_sha": "a75795aef2160f8a2f6824f9fdbd8ebcce4d6048",
+  "source_commit": "e1d5d35a24a492b4ba8fec2d4da343c1bed22d40",
+  "notes": "Two PROC FORMAT catalog definitions (num, school), then a grouped/stacked vbar applying both formats. sashelp.bweight is not in Jenner's bundled sashelp catalog, so substituted sashelp.heart with two small derived columns (smoker 0/1 from smoking, educ_level 0-2 from weight_status) to stand in for married/momedlevel. Moved the TITLE statement in step 2 to before 'proc format fmtlib;' instead of as the first statement inside the PROC FORMAT block - Jenner's PROC FORMAT parser does not currently accept an interleaved TITLE there (see run log / set/ regression test filed separately). Dropped steps 4-7 (class.dm / class.budget external course data)."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_lab21_ae_severity_arrays",
+  "source_file": "lab21.sas",
+  "source_blob_sha": "a4ed9572177b98a4ee053463e51a09b2d4ca71dc",
+  "source_commit": "e1d5d35a24a492b4ba8fec2d4da343c1bed22d40",
+  "notes": "Adverse-event severity tally: PROC SORT then a DATA step using a _temporary_ character array, a parallel counter array, retain, and first./last. by-group processing to count MILD/MODERATE/SEVERE occurrences per AE term. class.ae was a course-shared external dataset (~/my_shared_file_links/...) not available outside the class environment; substituted a small 12-row mock AE dataset (datalines) with the same AESOC/AETERM/AESEV shape so the array/retain logic runs completely unmodified. Dropped the LB-restructuring (#3-4) and prostate/freq (#5-6) sections, which needed separate external datasets, to keep this bundle focused on the array technique."
+}

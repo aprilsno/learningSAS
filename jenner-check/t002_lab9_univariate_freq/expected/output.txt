@@ -1,0 +1,383 @@
+                                                  Plots of heart Data
+
+                        Smoking status=Heavy (16-25)
+
+                                                The UNIVARIATE Procedure
+                                          Variable:  WEIGHT  (Weight (pounds))
+
+                                                        Moments
+
+N                                 15    Sum Weights                       15
+Mean                      188.733333    Sum Observations         2831.000000
+Std Deviation              19.601263    Variance                  384.209524
+Skewness                   -1.181498    Kurtosis                    0.425075
+Uncorrected SS         539683.000000    Corrected SS             5378.933333
+Coeff Variation            10.385692    Std Error Mean              5.061024
+
+          Basic Statistical Measures           
+
+Location              Variability              
+--------  ----------  -------------  ----------
+Mean      188.733333  Std Deviation   19.601263
+Median    196.000000  Variance       384.209524
+Mode      200.000000  Range           62.000000
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min      148.000000
+1%          148.000000
+5%          148.000000
+10%         150.000000
+25% Q1      175.000000
+50% Median  196.000000
+75% Q3      202.000000
+90%         208.000000
+95%         210.000000
+99%         210.000000
+100% Max    210.000000
+
+           Extreme Observations           
+
+       Lowest               Highest
+     Value       Obs       Value       Obs
+----------  --------  ----------  --------
+148.000000        14  200.000000        13
+150.000000         6  202.000000         9
+170.000000         4  204.000000        15
+175.000000        10  208.000000        11
+185.000000         1  210.000000         5
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  37.29153    Pr > |t|    <.0001
+                                    Sign           M       7.5    Pr >= |M|   <.0001
+                                    Signed Rank    S        60    Pr >= |S|   <.0001
+
+
+                        Smoking status=Light (1-5)
+
+                                                The UNIVARIATE Procedure
+                                          Variable:  WEIGHT  (Weight (pounds))
+
+                                                        Moments
+
+N                                  5    Sum Weights                        5
+Mean                      175.800000    Sum Observations          879.000000
+Std Deviation              22.185581    Variance                  492.200000
+Skewness                   -1.718282    Kurtosis                    3.351232
+Uncorrected SS         156497.000000    Corrected SS             1968.800000
+Coeff Variation            12.619784    Std Error Mean              9.921693
+
+          Basic Statistical Measures           
+
+Location              Variability              
+--------  ----------  -------------  ----------
+Mean      175.800000  Std Deviation   22.185581
+Median    180.000000  Variance       492.200000
+Mode               .  Range           57.000000
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min      138.000000
+1%          138.000000
+5%          138.000000
+10%         138.000000
+25% Q1      178.000000
+50% Median  180.000000
+75% Q3      188.000000
+90%         195.000000
+95%         195.000000
+99%         195.000000
+100% Max    195.000000
+
+           Extreme Observations           
+
+       Lowest               Highest
+     Value       Obs       Value       Obs
+----------  --------  ----------  --------
+138.000000         2  138.000000         2
+178.000000         5  178.000000         5
+180.000000         4  180.000000         4
+188.000000         3  188.000000         3
+195.000000         1  195.000000         1
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  17.71875    Pr > |t|    <.0001
+                                    Sign           M       2.5    Pr >= |M|   0.0625
+                                    Signed Rank    S       7.5    Pr >= |S|   0.0625
+
+
+                        Smoking status=Moderate (6-15)
+
+                                                The UNIVARIATE Procedure
+                                          Variable:  WEIGHT  (Weight (pounds))
+
+                                                        Moments
+
+N                                  9    Sum Weights                        9
+Mean                      174.444444    Sum Observations         1570.000000
+Std Deviation              17.299647    Variance                  299.277778
+Skewness                    0.384136    Kurtosis                   -0.730965
+Uncorrected SS         276272.000000    Corrected SS             2394.222222
+Coeff Variation             9.916995    Std Error Mean              5.766549
+
+          Basic Statistical Measures           
+
+Location              Variability              
+--------  ----------  -------------  ----------
+Mean      174.444444  Std Deviation   17.299647
+Median    178.000000  Variance       299.277778
+Mode      155.000000  Range           50.000000
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min      155.000000
+1%          155.000000
+5%          155.000000
+10%         155.000000
+25% Q1      158.000000
+50% Median  178.000000
+75% Q3      184.000000
+90%         205.000000
+95%         205.000000
+99%         205.000000
+100% Max    205.000000
+
+           Extreme Observations           
+
+       Lowest               Highest
+     Value       Obs       Value       Obs
+----------  --------  ----------  --------
+155.000000         2  178.000000         6
+155.000000         5  182.000000         9
+158.000000         3  184.000000         4
+165.000000         7  188.000000         1
+178.000000         6  205.000000         8
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   30.2511    Pr > |t|    <.0001
+                                    Sign           M       4.5    Pr >= |M|   0.0039
+                                    Signed Rank    S      22.5    Pr >= |S|   0.0039
+
+
+                        Smoking status=Non-smoker
+
+                                                The UNIVARIATE Procedure
+                                          Variable:  WEIGHT  (Weight (pounds))
+
+                                                        Moments
+
+N                                 21    Sum Weights                       21
+Mean                      161.095238    Sum Observations         3383.000000
+Std Deviation              25.810666    Variance                  666.190476
+Skewness                    0.090650    Kurtosis                   -1.806373
+Uncorrected SS         558309.000000    Corrected SS            13323.809524
+Coeff Variation            16.021992    Std Error Mean              5.632349
+
+          Basic Statistical Measures           
+
+Location              Variability              
+--------  ----------  -------------  ----------
+Mean      161.095238  Std Deviation   25.810666
+Median    160.000000  Variance       666.190476
+Mode      140.000000  Range           72.000000
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min      128.000000
+1%          128.000000
+5%          130.000000
+10%         132.000000
+25% Q1      136.000000
+50% Median  160.000000
+75% Q3      185.000000
+90%         192.000000
+95%         195.000000
+99%         200.000000
+100% Max    200.000000
+
+           Extreme Observations           
+
+       Lowest               Highest
+     Value       Obs       Value       Obs
+----------  --------  ----------  --------
+128.000000         9  186.000000        14
+130.000000         8  190.000000         6
+132.000000         4  192.000000        11
+134.000000        20  195.000000        19
+135.000000        10  200.000000        15
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  28.60179    Pr > |t|    <.0001
+                                    Sign           M      10.5    Pr >= |M|   <.0001
+                                    Signed Rank    S     115.5    Pr >= |S|   <.0001
+
+
+                    Stem Leaf                     #  Boxplot
+                128 |0                      1   
+                129 |                       0   
+                130 |0                      1   
+                131 |                       0   
+                132 |0                      1   
+                133 |                       0   
+                134 |0                      1   
+                135 |0                      1   
+                136 |0                      1   
+                137 |                       0   
+                138 |0                      1   
+                139 |                       0   
+                140 |00                     2   
+                141 |                       0   
+                142 |0                      1   
+                143 |                       0   
+                144 |                       0   
+                145 |0                      1   
+                146 |                       0   
+                147 |                       0   
+                148 |0                      1   
+                149 |                       0   
+                150 |0                      1  |
+                151 |                       0  |
+                152 |                       0  |
+                153 |                       0  |
+                154 |                       0  |
+                155 |00                     2  |
+                156 |                       0  |
+                157 |                       0  |
+                158 |0                      1  |
+                159 |                       0  |
+                160 |0                      1  |
+                161 |                       0  |
+                162 |                       0  |
+                163 |                       0  |
+                164 |                       0  |
+                165 |0                      1  |
+                166 |                       0  |
+                167 |                       0  |
+                168 |                       0  |
+                169 |                       0  |
+                170 |0                      1  |
+                171 |                       0  |
+                172 |                       0  |
+                173 |                       0  |
+                174 |                       0  |
+                175 |00                     2  |
+                176 |0                      1  |
+                177 |                       0  |
+                178 |00                     2  |
+                179 |                       0  +
+                180 |00                     2  +
+                181 |                       0  |
+                182 |00                     2  |
+                183 |                       0  |
+                184 |0                      1  |
+                185 |00                     2  |
+                186 |0                      1  |
+                187 |                       0  |
+                188 |00                     2  |
+                189 |                       0  |
+                190 |00                     2  |
+                191 |                       0  |
+                192 |0                      1  |
+                193 |                       0  |
+                194 |                       0  |
+                195 |000                    3   
+                196 |0                      1   
+                197 |                       0   
+                198 |0                      1   
+                199 |                       0   
+                200 |000                    3   
+                201 |                       0   
+                202 |0                      1   
+                203 |                       0   
+                204 |0                      1   
+                205 |0                      1   
+                206 |                       0   
+                207 |                       0   
+                208 |0                      1   
+                209 |                       0   
+                210 |0                      1   
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 1
+
+
+
+                         Normal Probability Plot
+       210+                                       +++ *   *
+          |                                     +* **
+          |                                ******
+          |                             ***++
+          |                          ***++
+          |                       ***+++
+          |                      **++
+          |                     *++
+          |                   +**
+          |                +++**
+          |              ++ **
+          |           +++***
+          |        +** **
+       128+   *  +*
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+
+
+                                                    Schematic Plots
+
+       210 +      |
+           |   +-----+                    |           |
+           |   *-----*        |           |           |
+           |   |  +  |     +-----+     +-----+     +-----+
+    180.18 +   |     |     +-----+     *-----*     |     |
+           |   +-----+                 |  +  |     |     |
+           |      |                    |     |     |     |
+           |      |                    +-----+     *--+--*
+    150.36 +      |                                |     |
+           |                                       |     |
+           |                  *                    +-----+
+       128 +                                          |
+           ------+-----------+-----------+-----------+-----
+Smoking st Heavy (16-2 Light (1-5) Moderate (6  Non-smoker
+
+                                           Sex by Weight_Status in Heart Data
+
+                                                   The FREQ Procedure
+
+Table of Sex by Weight status
+
+Frequency
+Percent
+
+Sex    |    Normal |Overweight |      Total
+-------+-----------+-----------+-----------
+Female |        11 |         7 |         18
+       |     22.00 |     14.00 |      36.00
+-------+-----------+-----------+-----------
+Male   |        16 |        16 |         32
+       |     32.00 |     32.00 |      64.00
+-------+-----------+-----------+-----------
+Total  |        27 |        23 |         50
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_lab24_macro_q2_q4",
+  "source_file": "lab24.sas",
+  "source_blob_sha": "ec23daba7e6ee937f415a9c19693c88472a548ce",
+  "source_commit": "e1d5d35a24a492b4ba8fec2d4da343c1bed22d40",
+  "notes": "Two macro definitions (%q2: PROC MEANS + PROC PRINT by class/var/stat args; %q4: conditional PROC PRINT gated on a global macro variable) exercised with mprint/mlogic/symbolgen debugging on. Dropped only the %q2(lib=class, ds=budget, ...) call, which targeted an external course-shared dataset; kept the %q2(lib=sashelp, ds=baseball, ...) and both %q4 calls unmodified, which already ran against sashelp tables in the original script."
+}

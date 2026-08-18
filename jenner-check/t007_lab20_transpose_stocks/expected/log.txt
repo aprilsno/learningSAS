@@ -1,0 +1,14 @@
+NOTE: Program being run by 730317945
+NOTE: Option OBS changed to 100.
+NOTE: PROC SORT data=sashelp.stocks
+
+NOTE: Read 699 rows from sashelp.stocks.
+NOTE: Wrote stocks (100 rows, 8 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC TRANSPOSE data=stocks
+
+NOTE: Created 34 rows.
+NOTE: Output written to /tmp/work/r_db31763e5489424487d1e2608fc4c170/work/07be207d-1455-42f0-9222-6a1210efe4c8/stocks_trans.avro.
+NOTE: PROC SGPLOT data=stocks_trans
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg

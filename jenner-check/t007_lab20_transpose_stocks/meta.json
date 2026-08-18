@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_lab20_transpose_stocks",
+  "source_file": "lab20.sas",
+  "source_blob_sha": "ec557293366967cedc54c6fe681dec0b219ab037",
+  "source_commit": "e1d5d35a24a492b4ba8fec2d4da343c1bed22d40",
+  "notes": "PROC SORT + PROC TRANSPOSE (by-group, id=stock, var=open) on sashelp.stocks, then a PROC SGPLOT series plot on the transposed data - steps 3-4 of the original lab, unmodified. Dropped steps 1-2 and 5-6, which needed the external class.budget course dataset."
+}

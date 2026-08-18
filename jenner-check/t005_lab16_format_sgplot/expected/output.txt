@@ -1,0 +1,14 @@
+The FORMAT Procedure
+Format Name: NUM
+    Start            End    Label
+        0              0    No
+        1              1    Yes
+
+Format Name: SCHOOL
+    Start            End    Label
+        0              0    Unknown
+        1              1    High School
+        2              2    College/University
+        3              3    Graduate Studies
+                                  2. Catalog with Information About Informats/Formats
+

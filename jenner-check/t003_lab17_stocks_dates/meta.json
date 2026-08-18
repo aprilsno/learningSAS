@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_lab17_stocks_dates",
+  "source_file": "lab17.sas",
+  "source_blob_sha": "13ce7aa832fe840515a4339c5caaa959ab0a10d4",
+  "source_commit": "e1d5d35a24a492b4ba8fec2d4da343c1bed22d40",
+  "notes": "DATA step date-range loop with rand('Uniform'), then two DATA-step transformations of sashelp.stocks (fixed do-loop and do-until variants) each followed by PROC PRINT. Added call streaminit(20211013) so the captured run is reproducible (original used the default time-seeded stream). Dropped step 7 (data _null_; set class.prostate;), which read an external course-shared dataset not available outside the class file share."
+}

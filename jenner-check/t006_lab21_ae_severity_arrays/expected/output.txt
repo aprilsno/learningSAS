@@ -1,0 +1,5 @@
+                                             2. Bronchitis Severity Counts
+
+  Obs      aeterm       aesoc  mild  moderate  severe
+    2  Bronchitis  Infections     2         2       1
+
