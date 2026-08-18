@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_lab2_demographics",
+  "source_file": "lab2.sas",
+  "source_blob_sha": "313d32ce7e6aaeb0aac9ce942023134ff06a87ba",
+  "source_commit": "e1d5d35a24a492b4ba8fec2d4da343c1bed22d40",
+  "notes": "PROC CONTENTS + PROC PRINT on a sashelp table, then a hand-built DATA step and a second PROC CONTENTS. Removed the proc printto log-redirection wrapper (hardcoded /home/u49497589 path); substituted sashelp.class for sashelp.demographics, which is not in Jenner's bundled sashelp catalog. No other logic changed."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_lab9_univariate_freq",
+  "source_file": "lab9.sas",
+  "source_blob_sha": "eb79e1efa765b8ee9bb3869139c876b8cfeb03a3",
+  "source_commit": "e1d5d35a24a492b4ba8fec2d4da343c1bed22d40",
+  "notes": "PROC SORT + PROC UNIVARIATE by-group with ODS plots, then PROC FREQ crosstab with freqplot. sashelp.bweight is not in Jenner's bundled sashelp catalog, so substituted sashelp.heart (momedlevel->smoking_status, momwtgain->weight for the univariate; the freq crosstab replaces the original class.dm external course dataset). Dropped the AGREE table (momsmoke*boy in the original) since sashelp.heart has no matching-category variable pair to agree over; kept the crosstab + freqplot exercise intact."
+}

@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-18T17:51:24Z",
+  "_captured_run_id": "r_6a8f9687d9214b809e65c476b80e2a01",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC CONTENTS data=sashelp.class",
+    "NOTE: PROC CONTENTS completed: 19 observations, 5 variables",
+    "NOTE: PROC PRINT completed: 8 observations printed, 5 variables",
+    "NOTE: Wrote Demographics (1 rows, 3 columns).",
+    "NOTE: PROC CONTENTS completed: 1 observations, 3 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

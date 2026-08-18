@@ -1,0 +1,53 @@
+NOTE: Program being run by 730317945
+NOTE: Option OBS changed to 100.
+MLOGIC(Q2):  Beginning execution.
+MLOGIC(Q2):  Parameter LIB has value sashelp
+MLOGIC(Q2):  Parameter DS has value baseball
+MLOGIC(Q2):  Parameter CLASS has value team
+MLOGIC(Q2):  Parameter VAR has value crhits crrbi
+MLOGIC(Q2):  Parameter STAT has value mean
+SYMBOLGEN:  Macro variable DS resolves to baseball
+SYMBOLGEN:  Macro variable LIB resolves to sashelp
+SYMBOLGEN:  Macro variable DS resolves to baseball
+SYMBOLGEN:  Macro variable STAT resolves to mean
+SYMBOLGEN:  Macro variable CLASS resolves to team
+SYMBOLGEN:  Macro variable VAR resolves to crhits crrbi
+SYMBOLGEN:  Macro variable DS resolves to baseball
+SYMBOLGEN:  Macro variable DS resolves to baseball
+SYMBOLGEN:  Macro variable DS resolves to baseball
+MPRINT(Q2):   title "baseball";
+MPRINT(Q2):   ods noproctitle;
+MPRINT(Q2):   proc means data = sashelp.baseball mean;
+MPRINT(Q2):   class team;
+MPRINT(Q2):   var crhits crrbi;
+MPRINT(Q2):   output out=baseball_stats;
+MPRINT(Q2):   run;
+MPRINT(Q2):   proc print data = baseball_stats;
+MPRINT(Q2):   title "baseball_stats";
+MPRINT(Q2):   where _type_ = 1 and _stat_ = 'MEAN';
+MPRINT(Q2):   run;
+NOTE: Option TITLE changed to baseball.
+NOTE: PROC MEANS
+NOTE: Output dataset baseball_stats has 23 observations and 6 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC PRINT data=baseball_stats
+
+NOTE: PROC PRINT completed: 22 observations printed, 6 variables
+MLOGIC(Q4):  Beginning execution.
+MLOGIC(Q4):  Parameter DS has value sashelp.cars
+SYMBOLGEN:  Macro variable OBS resolves to 0
+SYMBOLGEN:  Macro variable DS resolves to sashelp.cars
+MPRINT(Q4):   title "sashelp.cars";
+NOTE: Option TITLE changed to sashelp.cars.
+MLOGIC(Q4):  Beginning execution.
+MLOGIC(Q4):  Parameter DS has value sashelp.class
+SYMBOLGEN:  Macro variable OBS resolves to 1
+SYMBOLGEN:  Macro variable DS resolves to sashelp.class
+SYMBOLGEN:  Macro variable DS resolves to sashelp.class
+MPRINT(Q4):   title "sashelp.class";
+MPRINT(Q4):   proc print data = sashelp.class (obs=5);
+MPRINT(Q4):   run;
+NOTE: Option TITLE changed to sashelp.class.
+NOTE: PROC PRINT data=sashelp.class
+
+NOTE: PROC PRINT completed: 5 observations printed, 5 variables

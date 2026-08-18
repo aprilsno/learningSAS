@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-18T17:51:24Z",
+  "_captured_run_id": "r_888be28446de48ecb4d082c23f915372",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC SORT data=sashelp.heart",
+    "NOTE: Read 50 rows from sashelp.heart.",
+    "NOTE: Wrote heart (50 rows, 17 columns).",
+    "NOTE: PROC UNIVARIATE",
+    "NOTE: PROC FREQ"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
